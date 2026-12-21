@@ -1,0 +1,6 @@
+{
+  "name": "AutoMusic Video Studio",
+  "description": "Estudio automático de renderizado y exportación de videos musicales a partir de archivos MIDI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
